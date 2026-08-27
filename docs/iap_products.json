@@ -1,0 +1,18 @@
+{
+  "app": "CycleWheel",
+  "package": "com.CycleWheelMNG.CycleWheel",
+  "config": "https://api2.blwsmartware.net/N254.json",
+  "products": [
+    "cw_pack_1",
+    "cw_pack_2",
+    "cw_pack_3",
+    "cw_pack_4",
+    "cw_pack_5",
+    "cw_pack_6",
+    "cw_pack_7",
+    "cw_pack_8",
+    "cw_pack_9",
+    "cw_pack_10",
+    "cw_remove_ads"
+  ]
+}
